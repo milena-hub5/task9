@@ -1,0 +1,22 @@
+{% extends 'products/base.html' %}
+
+{% block title %}Home - My Store{% endblock %}
+
+{% block content %}
+<div style="text-align: center; padding: 4rem 0;">
+    <h1 style="font-size: 3rem; margin-bottom: 1rem; color: #2c3e50;">Welcome to Stranger things Store</h1>
+    <p style="font-size: 1.2rem; color: #666; margin-bottom: 2rem;">
+        Discover amazing products at great prices
+    </p>
+    <a href="{% url 'products' %}" style="
+        display: inline-block;
+        background: #344ddb;
+        color: white;
+        padding: 1rem 2rem;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 1.1rem;
+        transition: background 0.3s;
+    ">Browse Products</a>
+</div>
+{% endblock %}
